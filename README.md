@@ -92,3 +92,5 @@ Every push to `main` runs [.github/workflows/deploy.yml](.github/workflows/deplo
 
 1. The `check` job runs `node scripts/check.mjs`.
 2. The `deploy` job then publishes the `site/` folder to GitHub Pages. For this, the repository needs Settings → Pages → Source set to "GitHub Actions".
+
+**Vercel:** [vercel.json](vercel.json) tells Vercel to run the same check as its build step and to serve the `site/` folder. Importing the repository with the default settings is enough.
