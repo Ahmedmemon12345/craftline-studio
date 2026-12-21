@@ -1,0 +1,16 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Node tooling (the project has no npm dependencies, but keep installs out of git)
+node_modules/
+*.log
+.env*
+
+# Local coding-agent settings (can contain personal or machine-specific data)
+.claude/settings.local.json
+.claude/launch.json
