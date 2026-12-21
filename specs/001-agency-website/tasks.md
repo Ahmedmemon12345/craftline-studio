@@ -136,7 +136,7 @@ validation in `quickstart.md`.
 - [X] T034 Run `node scripts/check.mjs` and fix every failure
 - [X] T035 Run the quickstart.md validation in a browser (375/768/1280 px, both themes, keyboard, reduced motion, scripts off, form states) and fix what it finds
 - [X] T036 Remove the temporary Sync Impact Report comment from `.specify/memory/constitution.md` before committing
-- [ ] T037 Initialise git on `main`, create the public GitHub repository, push, switch Pages to GitHub Actions and confirm the site is live (FR-034, SC-008)
+- [X] T037 Initialise git on `main`, create the public GitHub repository, push, switch Pages to GitHub Actions and confirm the site is live (FR-034, SC-008)
 
 ---
 
