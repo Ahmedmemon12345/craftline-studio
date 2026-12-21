@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedmemon12345.github.io/craftline-studio/sitemap.xml
